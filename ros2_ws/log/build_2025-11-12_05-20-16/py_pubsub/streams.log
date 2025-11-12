@@ -1,0 +1,26 @@
+[1.950s] Invoking command in '/home/larox/Desktop/ros2_ws/src/py_pubsub': PYTHONPATH=/home/larox/Desktop/ros2_ws/build/py_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/larox/Desktop/ros2_ws/install/py_pubsub/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_pubsub build --build-base /home/larox/Desktop/ros2_ws/build/py_pubsub/build install --record /home/larox/Desktop/ros2_ws/build/py_pubsub/install.log --single-version-externally-managed install_data
+[2.693s] running egg_info
+[2.713s] writing ../../build/py_pubsub/py_pubsub.egg-info/PKG-INFO
+[2.732s] writing dependency_links to ../../build/py_pubsub/py_pubsub.egg-info/dependency_links.txt
+[2.747s] writing requirements to ../../build/py_pubsub/py_pubsub.egg-info/requires.txt
+[2.747s] writing top-level names to ../../build/py_pubsub/py_pubsub.egg-info/top_level.txt
+[3.143s] listing git files failed - pretending there aren't any
+[3.671s] reading manifest file '../../build/py_pubsub/py_pubsub.egg-info/SOURCES.txt'
+[3.672s] adding license file 'LICENSE'
+[3.696s] writing manifest file '../../build/py_pubsub/py_pubsub.egg-info/SOURCES.txt'
+[3.696s] running build
+[3.696s] running build_py
+[3.696s] copying py_pubsub/publisher_member_function.py -> /home/larox/Desktop/ros2_ws/build/py_pubsub/build/lib/py_pubsub
+[3.697s] copying py_pubsub/subscriber_member_function.py -> /home/larox/Desktop/ros2_ws/build/py_pubsub/build/lib/py_pubsub
+[3.697s] copying py_pubsub/__init__.py -> /home/larox/Desktop/ros2_ws/build/py_pubsub/build/lib/py_pubsub
+[3.697s] running install
+[3.705s] running install_lib
+[3.800s] running install_data
+[3.800s] copying resource/py_pubsub -> /home/larox/Desktop/ros2_ws/install/py_pubsub/share/ament_index/resource_index/packages
+[3.800s] copying package.xml -> /home/larox/Desktop/ros2_ws/install/py_pubsub/share/py_pubsub
+[3.800s] running install_egg_info
+[3.820s] removing '/home/larox/Desktop/ros2_ws/install/py_pubsub/lib/python3.10/site-packages/py_pubsub-0.0.0-py3.10.egg-info' (and everything under it)
+[3.842s] Copying ../../build/py_pubsub/py_pubsub.egg-info to /home/larox/Desktop/ros2_ws/install/py_pubsub/lib/python3.10/site-packages/py_pubsub-0.0.0-py3.10.egg-info
+[3.847s] running install_scripts
+[3.909s] writing list of installed files to '/home/larox/Desktop/ros2_ws/build/py_pubsub/install.log'
+[4.131s] Invoked command in '/home/larox/Desktop/ros2_ws/src/py_pubsub' returned '0': PYTHONPATH=/home/larox/Desktop/ros2_ws/build/py_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/larox/Desktop/ros2_ws/install/py_pubsub/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_pubsub build --build-base /home/larox/Desktop/ros2_ws/build/py_pubsub/build install --record /home/larox/Desktop/ros2_ws/build/py_pubsub/install.log --single-version-externally-managed install_data

@@ -1,0 +1,15 @@
+/home/larox/Desktop/ros2_ws/install/action_tutorial_interfaces/share/ament_index/resource_index/package_run_dependencies/action_tutorial_interfaces
+/home/larox/Desktop/ros2_ws/install/action_tutorial_interfaces/share/ament_index/resource_index/parent_prefix_path/action_tutorial_interfaces
+/home/larox/Desktop/ros2_ws/install/action_tutorial_interfaces/share/action_tutorial_interfaces/environment/ament_prefix_path.sh
+/home/larox/Desktop/ros2_ws/install/action_tutorial_interfaces/share/action_tutorial_interfaces/environment/ament_prefix_path.dsv
+/home/larox/Desktop/ros2_ws/install/action_tutorial_interfaces/share/action_tutorial_interfaces/environment/path.sh
+/home/larox/Desktop/ros2_ws/install/action_tutorial_interfaces/share/action_tutorial_interfaces/environment/path.dsv
+/home/larox/Desktop/ros2_ws/install/action_tutorial_interfaces/share/action_tutorial_interfaces/local_setup.bash
+/home/larox/Desktop/ros2_ws/install/action_tutorial_interfaces/share/action_tutorial_interfaces/local_setup.sh
+/home/larox/Desktop/ros2_ws/install/action_tutorial_interfaces/share/action_tutorial_interfaces/local_setup.zsh
+/home/larox/Desktop/ros2_ws/install/action_tutorial_interfaces/share/action_tutorial_interfaces/local_setup.dsv
+/home/larox/Desktop/ros2_ws/install/action_tutorial_interfaces/share/action_tutorial_interfaces/package.dsv
+/home/larox/Desktop/ros2_ws/install/action_tutorial_interfaces/share/ament_index/resource_index/packages/action_tutorial_interfaces
+/home/larox/Desktop/ros2_ws/install/action_tutorial_interfaces/share/action_tutorial_interfaces/cmake/action_tutorial_interfacesConfig.cmake
+/home/larox/Desktop/ros2_ws/install/action_tutorial_interfaces/share/action_tutorial_interfaces/cmake/action_tutorial_interfacesConfig-version.cmake
+/home/larox/Desktop/ros2_ws/install/action_tutorial_interfaces/share/action_tutorial_interfaces/package.xml

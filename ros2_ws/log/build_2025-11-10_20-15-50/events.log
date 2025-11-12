@@ -1,0 +1,685 @@
+[0.000000] (-) TimerEvent: {}
+[0.000349] (turtlesim) JobQueued: {'identifier': 'turtlesim', 'dependencies': OrderedDict()}
+[0.000430] (turtlesim) JobStarted: {'identifier': 'turtlesim'}
+[0.008612] (turtlesim) JobProgress: {'identifier': 'turtlesim', 'progress': 'cmake'}
+[0.009397] (turtlesim) Command: {'cmd': ['/usr/bin/cmake', '/home/larox/ros2_ws/src/ros_tutorials/turtlesim', '-DCMAKE_INSTALL_PREFIX=/home/larox/ros2_ws/install/turtlesim'], 'cwd': '/home/larox/ros2_ws/build/turtlesim', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'larox'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/larox'), ('OLDPWD', '/home/larox/ros2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '1318'), ('SYSTEMD_EXEC_PID', '1481'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1001/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'larox'), ('JOURNAL_STREAM', '8:4074'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'larox'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/larox/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ubun:@/tmp/.ICE-unix/1451,unix/ubun:/tmp/.ICE-unix/1451'), ('INVOCATION_ID', 'fdc34fc34a4a45709aa3afb6ec9f9c72'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1001'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1001/.mutter-Xwaylandauth.ALM0F3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1001/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:9081fbed-a651-450f-9a7d-050729d1673f'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/larox/ros2_ws/build/turtlesim'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.083314] (turtlesim) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.098900] (-) TimerEvent: {}
+[0.144241] (turtlesim) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.150170] (turtlesim) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.199541] (-) TimerEvent: {}
+[0.232078] (turtlesim) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.237428] (turtlesim) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.238004] (turtlesim) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.238102] (turtlesim) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.240581] (turtlesim) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.300637] (-) TimerEvent: {}
+[0.358501] (turtlesim) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.363377] (turtlesim) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.364206] (turtlesim) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.364282] (turtlesim) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.366110] (turtlesim) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.401493] (-) TimerEvent: {}
+[0.512869] (-) TimerEvent: {}
+[0.619680] (-) TimerEvent: {}
+[0.669722] (turtlesim) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.721727] (-) TimerEvent: {}
+[0.744734] (turtlesim) StdoutLine: {'line': b'-- Found ament_index_cpp: 1.4.0 (/opt/ros/humble/share/ament_index_cpp/cmake)\n'}
+[0.750809] (turtlesim) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[0.784329] (turtlesim) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.788237] (turtlesim) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.795296] (turtlesim) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.805411] (turtlesim) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.817519] (turtlesim) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.822178] (-) TimerEvent: {}
+[0.909418] (turtlesim) StdoutLine: {'line': b'-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.931687] (-) TimerEvent: {}
+[0.932360] (turtlesim) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.934387] (turtlesim) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.031973] (-) TimerEvent: {}
+[1.046589] (turtlesim) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[1.074059] (turtlesim) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.107351] (turtlesim) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.113427] (turtlesim) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.134124] (-) TimerEvent: {}
+[1.211863] (turtlesim) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.212426] (turtlesim) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.234545] (-) TimerEvent: {}
+[1.302436] (turtlesim) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.303103] (turtlesim) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.331462] (turtlesim) StdoutLine: {'line': b'-- Found rclcpp_action: 16.0.15 (/opt/ros/humble/share/rclcpp_action/cmake)\n'}
+[1.334834] (-) TimerEvent: {}
+[1.358754] (turtlesim) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[1.381380] (turtlesim) StdoutLine: {'line': b'-- Found std_srvs: 4.9.0 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[1.436502] (-) TimerEvent: {}
+[1.543706] (-) TimerEvent: {}
+[1.644544] (-) TimerEvent: {}
+[1.677530] (turtlesim) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[1.745263] (-) TimerEvent: {}
+[1.845684] (-) TimerEvent: {}
+[1.946979] (-) TimerEvent: {}
+[1.979270] (turtlesim) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.047633] (-) TimerEvent: {}
+[2.075429] (turtlesim) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.102891] (turtlesim) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[2.108404] (turtlesim) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[2.137359] (turtlesim) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[2.137710] (turtlesim) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[2.137770] (turtlesim) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[2.137814] (turtlesim) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[2.149080] (-) TimerEvent: {}
+[2.156191] (turtlesim) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[2.214354] (turtlesim) StdoutLine: {'line': b'-- Configuring done\n'}
+[2.249471] (-) TimerEvent: {}
+[2.269411] (turtlesim) StdoutLine: {'line': b'-- Generating done\n'}
+[2.284496] (turtlesim) StdoutLine: {'line': b'-- Build files have been written to: /home/larox/ros2_ws/build/turtlesim\n'}
+[2.300352] (turtlesim) CommandEnded: {'returncode': 0}
+[2.303599] (turtlesim) JobProgress: {'identifier': 'turtlesim', 'progress': 'build'}
+[2.303643] (turtlesim) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/larox/ros2_ws/build/turtlesim', '--', '-j5', '-l5'], 'cwd': '/home/larox/ros2_ws/build/turtlesim', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'larox'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/larox'), ('OLDPWD', '/home/larox/ros2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '1318'), ('SYSTEMD_EXEC_PID', '1481'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1001/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'larox'), ('JOURNAL_STREAM', '8:4074'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'larox'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/larox/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ubun:@/tmp/.ICE-unix/1451,unix/ubun:/tmp/.ICE-unix/1451'), ('INVOCATION_ID', 'fdc34fc34a4a45709aa3afb6ec9f9c72'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1001'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1001/.mutter-Xwaylandauth.ALM0F3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1001/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:9081fbed-a651-450f-9a7d-050729d1673f'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/larox/ros2_ws/build/turtlesim'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[2.349886] (-) TimerEvent: {}
+[2.358558] (turtlesim) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[2.373289] (turtlesim) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[2.395566] (turtlesim) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_copy_turtlesim\n'}
+[2.450277] (-) TimerEvent: {}
+[2.551724] (-) TimerEvent: {}
+[2.598429] (turtlesim) StdoutLine: {'line': b'running egg_info\n'}
+[2.614311] (turtlesim) StdoutLine: {'line': b'creating turtlesim.egg-info\n'}
+[2.614808] (turtlesim) StdoutLine: {'line': b'writing turtlesim.egg-info/PKG-INFO\n'}
+[2.615111] (turtlesim) StdoutLine: {'line': b'writing dependency_links to turtlesim.egg-info/dependency_links.txt\n'}
+[2.615170] (turtlesim) StdoutLine: {'line': b'writing top-level names to turtlesim.egg-info/top_level.txt\n'}
+[2.615528] (turtlesim) StdoutLine: {'line': b"writing manifest file 'turtlesim.egg-info/SOURCES.txt'\n"}
+[2.652542] (-) TimerEvent: {}
+[2.683435] (turtlesim) StderrLine: {'line': b"listing git files failed - pretending there aren't any\n"}
+[2.753235] (-) TimerEvent: {}
+[2.812716] (turtlesim) StdoutLine: {'line': b"reading manifest file 'turtlesim.egg-info/SOURCES.txt'\n"}
+[2.812917] (turtlesim) StdoutLine: {'line': b"writing manifest file 'turtlesim.egg-info/SOURCES.txt'\n"}
+[2.847603] (turtlesim) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_build_turtlesim_egg\n'}
+[2.853930] (-) TimerEvent: {}
+[2.970441] (-) TimerEvent: {}
+[3.071168] (-) TimerEvent: {}
+[3.172969] (-) TimerEvent: {}
+[3.234954] (turtlesim) StdoutLine: {'line': b'[  2%] Built target turtlesim__cpp\n'}
+[3.240254] (turtlesim) StdoutLine: {'line': b'[  4%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_generator_c.dir/rosidl_generator_c/turtlesim/msg/detail/color__functions.c.o\x1b[0m\n'}
+[3.240446] (turtlesim) StdoutLine: {'line': b'[  4%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_generator_c.dir/rosidl_generator_c/turtlesim/srv/detail/kill__functions.c.o\x1b[0m\n'}
+[3.240486] (turtlesim) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_generator_c.dir/rosidl_generator_c/turtlesim/msg/detail/pose__functions.c.o\x1b[0m\n'}
+[3.240683] (turtlesim) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_generator_c.dir/rosidl_generator_c/turtlesim/action/detail/rotate_absolute__functions.c.o\x1b[0m\n'}
+[3.263546] (turtlesim) StdoutLine: {'line': b'[  7%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[3.279230] (-) TimerEvent: {}
+[3.382125] (-) TimerEvent: {}
+[3.389612] (turtlesim) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_generator_c.dir/rosidl_generator_c/turtlesim/srv/detail/set_pen__functions.c.o\x1b[0m\n'}
+[3.389791] (turtlesim) StdoutLine: {'line': b'[  9%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[3.393924] (turtlesim) StdoutLine: {'line': b'[ 10%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[3.459367] (turtlesim) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_generator_c.dir/rosidl_generator_c/turtlesim/srv/detail/teleport_absolute__functions.c.o\x1b[0m\n'}
+[3.459578] (turtlesim) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_generator_c.dir/rosidl_generator_c/turtlesim/srv/detail/spawn__functions.c.o\x1b[0m\n'}
+[3.486132] (-) TimerEvent: {}
+[3.517251] (turtlesim) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_generator_c.dir/rosidl_generator_c/turtlesim/srv/detail/teleport_relative__functions.c.o\x1b[0m\n'}
+[3.580291] (turtlesim) StdoutLine: {'line': b'[ 14%] \x1b[32m\x1b[1mLinking C shared library libturtlesim__rosidl_generator_c.so\x1b[0m\n'}
+[3.596353] (-) TimerEvent: {}
+[3.648435] (turtlesim) StdoutLine: {'line': b'[ 14%] Built target turtlesim__rosidl_generator_c\n'}
+[3.668188] (turtlesim) StdoutLine: {'line': b'[ 15%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[3.668346] (turtlesim) StdoutLine: {'line': b'[ 16%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[3.705006] (-) TimerEvent: {}
+[3.804746] (turtlesim) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/turtlesim/action/rotate_absolute__type_support.cpp.o\x1b[0m\n'}
+[3.805134] (-) TimerEvent: {}
+[3.920627] (-) TimerEvent: {}
+[4.051949] (turtlesim) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/turtlesim/action/detail/rotate_absolute__type_support.cpp.o\x1b[0m\n'}
+[4.052124] (-) TimerEvent: {}
+[4.130167] (turtlesim) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/turtlesim/action/detail/dds_fastrtps/rotate_absolute__type_support.cpp.o\x1b[0m\n'}
+[4.156628] (-) TimerEvent: {}
+[4.220898] (turtlesim) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/turtlesim/msg/color__type_support.cpp.o\x1b[0m\n'}
+[4.265221] (-) TimerEvent: {}
+[4.356205] (turtlesim) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/turtlesim/action/detail/rotate_absolute__type_support_c.cpp.o\x1b[0m\n'}
+[4.371270] (-) TimerEvent: {}
+[4.373350] (turtlesim) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/turtlesim/action/detail/rotate_absolute__type_support.c.o\x1b[0m\n'}
+[4.457265] (turtlesim) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/turtlesim/msg/detail/color__type_support.c.o\x1b[0m\n'}
+[4.463148] (turtlesim) StdoutLine: {'line': b'[ 24%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/turtlesim/msg/pose__type_support.cpp.o\x1b[0m\n'}
+[4.478201] (-) TimerEvent: {}
+[4.577813] (turtlesim) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/turtlesim/msg/detail/pose__type_support.c.o\x1b[0m\n'}
+[4.584707] (-) TimerEvent: {}
+[4.609516] (turtlesim) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/turtlesim/msg/detail/color__type_support.cpp.o\x1b[0m\n'}
+[4.643467] (turtlesim) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/turtlesim/srv/detail/kill__type_support.c.o\x1b[0m\n'}
+[4.676429] (turtlesim) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/turtlesim/msg/detail/dds_fastrtps/color__type_support.cpp.o\x1b[0m\n'}
+[4.691064] (-) TimerEvent: {}
+[4.691374] (turtlesim) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/turtlesim/msg/detail/color__type_support_c.cpp.o\x1b[0m\n'}
+[4.691535] (turtlesim) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/turtlesim/srv/detail/set_pen__type_support.c.o\x1b[0m\n'}
+[4.698879] (turtlesim) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/turtlesim/srv/kill__type_support.cpp.o\x1b[0m\n'}
+[4.738635] (turtlesim) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/turtlesim/srv/detail/spawn__type_support.c.o\x1b[0m\n'}
+[4.781654] (turtlesim) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/turtlesim/srv/detail/teleport_absolute__type_support.c.o\x1b[0m\n'}
+[4.804443] (-) TimerEvent: {}
+[4.823853] (turtlesim) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/turtlesim/srv/detail/teleport_relative__type_support.c.o\x1b[0m\n'}
+[4.865519] (turtlesim) StdoutLine: {'line': b'[ 35%] \x1b[32m\x1b[1mLinking C shared library libturtlesim__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[4.909806] (-) TimerEvent: {}
+[4.915511] (turtlesim) StdoutLine: {'line': b'[ 35%] Built target turtlesim__rosidl_typesupport_introspection_c\n'}
+[4.931005] (turtlesim) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/turtlesim/msg/detail/dds_fastrtps/pose__type_support.cpp.o\x1b[0m\n'}
+[4.931695] (turtlesim) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/turtlesim/srv/set_pen__type_support.cpp.o\x1b[0m\n'}
+[4.942421] (turtlesim) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/turtlesim/msg/detail/pose__type_support.cpp.o\x1b[0m\n'}
+[4.998836] (turtlesim) StdoutLine: {'line': b'[ 39%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/turtlesim/msg/detail/pose__type_support_c.cpp.o\x1b[0m\n'}
+[5.002166] (turtlesim) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/turtlesim/srv/spawn__type_support.cpp.o\x1b[0m\n'}
+[5.121548] (-) TimerEvent: {}
+[5.141175] (turtlesim) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/turtlesim/srv/detail/kill__type_support_c.cpp.o\x1b[0m\n'}
+[5.209200] (turtlesim) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/turtlesim/srv/teleport_absolute__type_support.cpp.o\x1b[0m\n'}
+[5.223300] (-) TimerEvent: {}
+[5.226444] (turtlesim) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/turtlesim/srv/detail/dds_fastrtps/kill__type_support.cpp.o\x1b[0m\n'}
+[5.237206] (turtlesim) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/turtlesim/srv/detail/kill__type_support.cpp.o\x1b[0m\n'}
+[5.388642] (turtlesim) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/turtlesim/srv/detail/set_pen__type_support_c.cpp.o\x1b[0m\n'}
+[5.388899] (-) TimerEvent: {}
+[5.416401] (turtlesim) StdoutLine: {'line': b'[ 46%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[5.420804] (turtlesim) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/turtlesim/srv/teleport_relative__type_support.cpp.o\x1b[0m\n'}
+[5.498976] (-) TimerEvent: {}
+[5.520626] (turtlesim) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/turtlesim/srv/detail/spawn__type_support_c.cpp.o\x1b[0m\n'}
+[5.554368] (turtlesim) StdoutLine: {'line': b'[ 49%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/turtlesim/srv/detail/dds_fastrtps/set_pen__type_support.cpp.o\x1b[0m\n'}
+[5.555338] (turtlesim) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/turtlesim/srv/detail/set_pen__type_support.cpp.o\x1b[0m\n'}
+[5.600838] (-) TimerEvent: {}
+[5.661008] (turtlesim) StdoutLine: {'line': b'[ 51%] \x1b[32m\x1b[1mLinking CXX shared library libturtlesim__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[5.708778] (-) TimerEvent: {}
+[5.731606] (turtlesim) StdoutLine: {'line': b'[ 51%] Built target turtlesim__rosidl_typesupport_cpp\n'}
+[5.745131] (turtlesim) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/turtlesim/srv/detail/spawn__type_support.cpp.o\x1b[0m\n'}
+[5.811036] (-) TimerEvent: {}
+[5.832315] (turtlesim) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/turtlesim/srv/detail/teleport_absolute__type_support_c.cpp.o\x1b[0m\n'}
+[5.884137] (turtlesim) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_c.dir/rosidl_typesupport_c/turtlesim/action/rotate_absolute__type_support.cpp.o\x1b[0m\n'}
+[5.886630] (turtlesim) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/turtlesim/srv/detail/teleport_absolute__type_support.cpp.o\x1b[0m\n'}
+[5.898283] (turtlesim) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/turtlesim/srv/detail/dds_fastrtps/spawn__type_support.cpp.o\x1b[0m\n'}
+[5.920548] (-) TimerEvent: {}
+[5.955905] (turtlesim) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_c.dir/rosidl_typesupport_c/turtlesim/msg/color__type_support.cpp.o\x1b[0m\n'}
+[6.014769] (turtlesim) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_c.dir/rosidl_typesupport_c/turtlesim/msg/pose__type_support.cpp.o\x1b[0m\n'}
+[6.022199] (-) TimerEvent: {}
+[6.063261] (turtlesim) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_c.dir/rosidl_typesupport_c/turtlesim/srv/kill__type_support.cpp.o\x1b[0m\n'}
+[6.112409] (turtlesim) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/turtlesim/srv/detail/dds_fastrtps/teleport_absolute__type_support.cpp.o\x1b[0m\n'}
+[6.123727] (-) TimerEvent: {}
+[6.125015] (turtlesim) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_c.dir/rosidl_typesupport_c/turtlesim/srv/set_pen__type_support.cpp.o\x1b[0m\n'}
+[6.166259] (turtlesim) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_c.dir/rosidl_typesupport_c/turtlesim/srv/spawn__type_support.cpp.o\x1b[0m\n'}
+[6.176642] (turtlesim) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/turtlesim/srv/detail/teleport_relative__type_support_c.cpp.o\x1b[0m\n'}
+[6.203714] (turtlesim) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_c.dir/rosidl_typesupport_c/turtlesim/srv/teleport_absolute__type_support.cpp.o\x1b[0m\n'}
+[6.225373] (-) TimerEvent: {}
+[6.244249] (turtlesim) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_c.dir/rosidl_typesupport_c/turtlesim/srv/teleport_relative__type_support.cpp.o\x1b[0m\n'}
+[6.271656] (turtlesim) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/turtlesim/srv/detail/teleport_relative__type_support.cpp.o\x1b[0m\n'}
+[6.301789] (turtlesim) StdoutLine: {'line': b'[ 67%] \x1b[32m\x1b[1mLinking CXX shared library libturtlesim__rosidl_typesupport_c.so\x1b[0m\n'}
+[6.317198] (turtlesim) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/turtlesim/srv/detail/dds_fastrtps/teleport_relative__type_support.cpp.o\x1b[0m\n'}
+[6.326299] (-) TimerEvent: {}
+[6.375588] (turtlesim) StdoutLine: {'line': b'[ 68%] Built target turtlesim__rosidl_typesupport_c\n'}
+[6.389234] (turtlesim) StdoutLine: {'line': b'[ 69%] \x1b[34m\x1b[1mGenerating include/turtlesim/moc_turtle_frame.cpp\x1b[0m\n'}
+[6.426917] (-) TimerEvent: {}
+[6.529548] (-) TimerEvent: {}
+[6.541783] (turtlesim) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX shared library libturtlesim__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[6.574176] (turtlesim) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding CXX object CMakeFiles/turtle_teleop_key.dir/tutorials/teleop_turtle_key.cpp.o\x1b[0m\n'}
+[6.629949] (-) TimerEvent: {}
+[6.693572] (turtlesim) StdoutLine: {'line': b'[ 71%] Built target turtlesim__rosidl_typesupport_fastrtps_c\n'}
+[6.697220] (turtlesim) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim_node.dir/src/turtlesim.cpp.o\x1b[0m\n'}
+[6.710276] (turtlesim) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim_node.dir/src/turtle.cpp.o\x1b[0m\n'}
+[6.732519] (-) TimerEvent: {}
+[6.754639] (turtlesim) StdoutLine: {'line': b'[ 74%] \x1b[32m\x1b[1mLinking CXX shared library libturtlesim__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[6.812041] (turtlesim) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX shared library libturtlesim__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[6.846278] (-) TimerEvent: {}
+[6.853230] (turtlesim) StdoutLine: {'line': b'[ 75%] Built target turtlesim__rosidl_typesupport_introspection_cpp\n'}
+[6.864836] (turtlesim) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim_node.dir/src/turtle_frame.cpp.o\x1b[0m\n'}
+[6.909779] (turtlesim) StdoutLine: {'line': b'[ 76%] Built target turtlesim__rosidl_typesupport_fastrtps_cpp\n'}
+[6.931413] (turtlesim) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding CXX object CMakeFiles/turtlesim_node.dir/include/turtlesim/moc_turtle_frame.cpp.o\x1b[0m\n'}
+[6.947182] (-) TimerEvent: {}
+[7.064980] (-) TimerEvent: {}
+[7.196325] (-) TimerEvent: {}
+[7.922337] (-) TimerEvent: {}
+[8.926637] (-) TimerEvent: {}
+[9.937725] (-) TimerEvent: {}
+[10.628332] (-) TimerEvent: {}
+[10.729703] (-) TimerEvent: {}
+[10.805374] (turtlesim) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding CXX object CMakeFiles/draw_square.dir/tutorials/draw_square.cpp.o\x1b[0m\n'}
+[10.861374] (-) TimerEvent: {}
+[10.995017] (-) TimerEvent: {}
+[11.009464] (turtlesim) StdoutLine: {'line': b'[ 79%] \x1b[32mBuilding CXX object CMakeFiles/mimic.dir/tutorials/mimic.cpp.o\x1b[0m\n'}
+[11.659781] (-) TimerEvent: {}
+[11.767094] (-) TimerEvent: {}
+[11.925250] (-) TimerEvent: {}
+[12.012949] (turtlesim) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking CXX executable turtle_teleop_key\x1b[0m\n'}
+[12.044391] (-) TimerEvent: {}
+[12.148528] (-) TimerEvent: {}
+[12.336530] (-) TimerEvent: {}
+[12.364121] (turtlesim) StdoutLine: {'line': b'[ 80%] Built target turtle_teleop_key\n'}
+[12.391524] (turtlesim) StdoutLine: {'line': b'[ 80%] Built target turtlesim\n'}
+[12.424902] (turtlesim) StdoutLine: {'line': b'[ 81%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[12.450200] (-) TimerEvent: {}
+[12.608385] (-) TimerEvent: {}
+[12.744650] (-) TimerEvent: {}
+[12.922643] (-) TimerEvent: {}
+[13.333978] (-) TimerEvent: {}
+[13.457426] (-) TimerEvent: {}
+[13.794749] (-) TimerEvent: {}
+[13.850395] (turtlesim) StdoutLine: {'line': b'[ 81%] Built target turtlesim__py\n'}
+[13.878372] (turtlesim) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_generator_py.dir/rosidl_generator_py/turtlesim/action/_rotate_absolute_s.c.o\x1b[0m\n'}
+[13.916339] (-) TimerEvent: {}
+[14.018467] (-) TimerEvent: {}
+[14.122528] (-) TimerEvent: {}
+[14.227290] (-) TimerEvent: {}
+[14.263664] (turtlesim) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_generator_py.dir/rosidl_generator_py/turtlesim/msg/_color_s.c.o\x1b[0m\n'}
+[14.327716] (-) TimerEvent: {}
+[14.393301] (turtlesim) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_generator_py.dir/rosidl_generator_py/turtlesim/msg/_pose_s.c.o\x1b[0m\n'}
+[14.462323] (-) TimerEvent: {}
+[14.482774] (turtlesim) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_generator_py.dir/rosidl_generator_py/turtlesim/srv/_kill_s.c.o\x1b[0m\n'}
+[14.566733] (-) TimerEvent: {}
+[14.607847] (turtlesim) StdoutLine: {'line': b'[ 86%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_generator_py.dir/rosidl_generator_py/turtlesim/srv/_set_pen_s.c.o\x1b[0m\n'}
+[14.669367] (-) TimerEvent: {}
+[14.705843] (turtlesim) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_generator_py.dir/rosidl_generator_py/turtlesim/srv/_spawn_s.c.o\x1b[0m\n'}
+[14.794511] (-) TimerEvent: {}
+[14.818490] (turtlesim) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_generator_py.dir/rosidl_generator_py/turtlesim/srv/_teleport_absolute_s.c.o\x1b[0m\n'}
+[14.897061] (-) TimerEvent: {}
+[14.915399] (turtlesim) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_generator_py.dir/rosidl_generator_py/turtlesim/srv/_teleport_relative_s.c.o\x1b[0m\n'}
+[15.004757] (-) TimerEvent: {}
+[15.036225] (turtlesim) StdoutLine: {'line': b'[ 90%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/turtlesim/libturtlesim__rosidl_generator_py.so\x1b[0m\n'}
+[15.091613] (turtlesim) StdoutLine: {'line': b'[ 90%] Built target turtlesim__rosidl_generator_py\n'}
+[15.117488] (-) TimerEvent: {}
+[15.120614] (turtlesim) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/turtlesim/_turtlesim_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[15.217791] (-) TimerEvent: {}
+[15.273988] (turtlesim) StdoutLine: {'line': b'[ 92%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/turtlesim/turtlesim_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[15.319981] (-) TimerEvent: {}
+[15.330359] (turtlesim) StdoutLine: {'line': b'[ 92%] Built target turtlesim__rosidl_typesupport_fastrtps_c__pyext\n'}
+[15.374769] (turtlesim) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/turtlesim/_turtlesim_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[15.420172] (-) TimerEvent: {}
+[15.522192] (-) TimerEvent: {}
+[15.623359] (-) TimerEvent: {}
+[15.662525] (turtlesim) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/turtlesim/turtlesim_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[15.726377] (-) TimerEvent: {}
+[15.740188] (turtlesim) StdoutLine: {'line': b'[ 94%] Built target turtlesim__rosidl_typesupport_introspection_c__pyext\n'}
+[15.780776] (turtlesim) StdoutLine: {'line': b'[ 95%] \x1b[32mBuilding C object CMakeFiles/turtlesim__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/turtlesim/_turtlesim_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[15.827430] (-) TimerEvent: {}
+[15.928430] (-) TimerEvent: {}
+[15.958128] (turtlesim) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/turtlesim/turtlesim_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[16.027424] (turtlesim) StdoutLine: {'line': b'[ 96%] Built target turtlesim__rosidl_typesupport_c__pyext\n'}
+[16.032151] (-) TimerEvent: {}
+[16.133134] (-) TimerEvent: {}
+[16.921351] (-) TimerEvent: {}
+[17.022222] (-) TimerEvent: {}
+[17.123224] (-) TimerEvent: {}
+[17.226026] (-) TimerEvent: {}
+[17.326625] (-) TimerEvent: {}
+[17.429050] (-) TimerEvent: {}
+[17.533211] (-) TimerEvent: {}
+[17.637566] (-) TimerEvent: {}
+[17.743556] (-) TimerEvent: {}
+[17.853850] (-) TimerEvent: {}
+[17.959917] (-) TimerEvent: {}
+[18.066408] (-) TimerEvent: {}
+[18.178129] (-) TimerEvent: {}
+[18.281366] (-) TimerEvent: {}
+[18.386305] (-) TimerEvent: {}
+[18.488600] (-) TimerEvent: {}
+[18.590360] (-) TimerEvent: {}
+[18.697515] (-) TimerEvent: {}
+[18.920853] (-) TimerEvent: {}
+[19.030341] (-) TimerEvent: {}
+[19.422817] (-) TimerEvent: {}
+[19.446330] (turtlesim) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking CXX executable turtlesim_node\x1b[0m\n'}
+[19.523106] (-) TimerEvent: {}
+[19.623789] (-) TimerEvent: {}
+[19.724311] (-) TimerEvent: {}
+[19.824746] (-) TimerEvent: {}
+[19.931248] (-) TimerEvent: {}
+[20.031959] (-) TimerEvent: {}
+[20.132555] (-) TimerEvent: {}
+[20.244308] (-) TimerEvent: {}
+[20.363172] (-) TimerEvent: {}
+[20.485013] (-) TimerEvent: {}
+[20.588623] (-) TimerEvent: {}
+[20.698295] (-) TimerEvent: {}
+[20.803419] (-) TimerEvent: {}
+[20.934852] (-) TimerEvent: {}
+[21.036160] (-) TimerEvent: {}
+[21.309010] (-) TimerEvent: {}
+[21.376104] (turtlesim) StdoutLine: {'line': b'[ 98%] \x1b[32m\x1b[1mLinking CXX executable mimic\x1b[0m\n'}
+[21.585398] (turtlesim) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable draw_square\x1b[0m\n'}
+[21.585598] (-) TimerEvent: {}
+[21.704566] (-) TimerEvent: {}
+[21.708492] (turtlesim) StdoutLine: {'line': b'[100%] Built target mimic\n'}
+[21.914833] (-) TimerEvent: {}
+[21.915379] (turtlesim) StdoutLine: {'line': b'[100%] Built target draw_square\n'}
+[22.170979] (-) TimerEvent: {}
+[22.187770] (turtlesim) StdoutLine: {'line': b'[100%] Built target turtlesim_node\n'}
+[22.204165] (turtlesim) CommandEnded: {'returncode': 0}
+[22.206064] (turtlesim) JobProgress: {'identifier': 'turtlesim', 'progress': 'install'}
+[22.218361] (turtlesim) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/larox/ros2_ws/build/turtlesim'], 'cwd': '/home/larox/ros2_ws/build/turtlesim', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'larox'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/larox'), ('OLDPWD', '/home/larox/ros2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '1318'), ('SYSTEMD_EXEC_PID', '1481'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1001/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'larox'), ('JOURNAL_STREAM', '8:4074'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'larox'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/larox/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ubun:@/tmp/.ICE-unix/1451,unix/ubun:/tmp/.ICE-unix/1451'), ('INVOCATION_ID', 'fdc34fc34a4a45709aa3afb6ec9f9c72'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1001'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1001/.mutter-Xwaylandauth.ALM0F3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1001/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:9081fbed-a651-450f-9a7d-050729d1673f'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/larox/ros2_ws/build/turtlesim'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[22.226130] (turtlesim) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[22.226530] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/ament_index/resource_index/rosidl_interfaces/turtlesim\n'}
+[22.226612] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim\n'}
+[22.227099] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv\n'}
+[22.227163] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/spawn.h\n'}
+[22.227609] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/kill.h\n'}
+[22.228210] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/teleport_relative.h\n'}
+[22.228402] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/set_pen.h\n'}
+[22.228438] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail\n'}
+[22.228466] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/spawn__type_support.h\n'}
+[22.228493] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/spawn__functions.c\n'}
+[22.229005] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/spawn__functions.h\n'}
+[22.229245] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/set_pen__type_support.h\n'}
+[22.230033] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_absolute__struct.h\n'}
+[22.230074] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_absolute__type_support.h\n'}
+[22.233862] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_relative__struct.h\n'}
+[22.239254] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/set_pen__functions.c\n'}
+[22.239343] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/kill__struct.h\n'}
+[22.239379] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_absolute__functions.h\n'}
+[22.239410] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/set_pen__functions.h\n'}
+[22.239437] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/kill__functions.h\n'}
+[22.239464] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_absolute__functions.c\n'}
+[22.239502] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/spawn__struct.h\n'}
+[22.239531] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/kill__functions.c\n'}
+[22.239555] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/set_pen__struct.h\n'}
+[22.239647] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/kill__type_support.h\n'}
+[22.239688] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_relative__functions.h\n'}
+[22.239802] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_relative__type_support.h\n'}
+[22.240025] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_relative__functions.c\n'}
+[22.240070] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/teleport_absolute.h\n'}
+[22.240786] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action\n'}
+[22.240844] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/rotate_absolute.h\n'}
+[22.241247] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail\n'}
+[22.241315] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail/rotate_absolute__functions.h\n'}
+[22.241704] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail/rotate_absolute__struct.h\n'}
+[22.241760] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail/rotate_absolute__functions.c\n'}
+[22.242132] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail/rotate_absolute__type_support.h\n'}
+[22.242287] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg\n'}
+[22.242341] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/pose.h\n'}
+[22.242644] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail\n'}
+[22.242698] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/color__functions.h\n'}
+[22.243061] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/color__struct.h\n'}
+[22.243355] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/color__type_support.h\n'}
+[22.243410] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/pose__functions.c\n'}
+[22.243694] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/pose__type_support.h\n'}
+[22.243751] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/pose__struct.h\n'}
+[22.244009] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/pose__functions.h\n'}
+[22.244314] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/color__functions.c\n'}
+[22.244373] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/color.h\n'}
+[22.244701] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/rosidl_generator_c__visibility_control.h\n'}
+[22.245048] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/environment/library_path.sh\n'}
+[22.245267] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/environment/library_path.dsv\n'}
+[22.245663] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/lib/libturtlesim__rosidl_generator_c.so\n'}
+[22.246253] (turtlesim) StdoutLine: {'line': b'-- Set runtime path of "/home/larox/ros2_ws/install/turtlesim/lib/libturtlesim__rosidl_generator_c.so" to ""\n'}
+[22.246322] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim\n'}
+[22.246360] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv\n'}
+[22.246391] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail\n'}
+[22.246504] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/set_pen__rosidl_typesupport_fastrtps_c.h\n'}
+[22.246557] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_absolute__rosidl_typesupport_fastrtps_c.h\n'}
+[22.246860] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/kill__rosidl_typesupport_fastrtps_c.h\n'}
+[22.247161] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_relative__rosidl_typesupport_fastrtps_c.h\n'}
+[22.247306] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/spawn__rosidl_typesupport_fastrtps_c.h\n'}
+[22.247774] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action\n'}
+[22.248058] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail\n'}
+[22.248321] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail/rotate_absolute__rosidl_typesupport_fastrtps_c.h\n'}
+[22.248380] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg\n'}
+[22.248413] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[22.248533] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail\n'}
+[22.248583] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/color__rosidl_typesupport_fastrtps_c.h\n'}
+[22.248786] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/pose__rosidl_typesupport_fastrtps_c.h\n'}
+[22.249115] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/lib/libturtlesim__rosidl_typesupport_fastrtps_c.so\n'}
+[22.249699] (turtlesim) StdoutLine: {'line': b'-- Set runtime path of "/home/larox/ros2_ws/install/turtlesim/lib/libturtlesim__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[22.249757] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim\n'}
+[22.250140] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv\n'}
+[22.250207] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/spawn.hpp\n'}
+[22.250241] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail\n'}
+[22.250353] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/set_pen__builder.hpp\n'}
+[22.250653] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/set_pen__struct.hpp\n'}
+[22.250712] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/spawn__traits.hpp\n'}
+[22.251021] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/spawn__builder.hpp\n'}
+[22.251391] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_absolute__type_support.hpp\n'}
+[22.251449] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_absolute__struct.hpp\n'}
+[22.251484] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/set_pen__traits.hpp\n'}
+[22.251777] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/spawn__type_support.hpp\n'}
+[22.251833] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_relative__builder.hpp\n'}
+[22.252184] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/kill__builder.hpp\n'}
+[22.252326] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/set_pen__type_support.hpp\n'}
+[22.252710] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/kill__struct.hpp\n'}
+[22.252766] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/kill__type_support.hpp\n'}
+[22.253115] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_relative__type_support.hpp\n'}
+[22.253256] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_absolute__builder.hpp\n'}
+[22.253528] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/kill__traits.hpp\n'}
+[22.253582] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_relative__struct.hpp\n'}
+[22.253999] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_relative__traits.hpp\n'}
+[22.254064] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/spawn__struct.hpp\n'}
+[22.254405] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_absolute__traits.hpp\n'}
+[22.255029] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/set_pen.hpp\n'}
+[22.255090] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/teleport_relative.hpp\n'}
+[22.255446] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/teleport_absolute.hpp\n'}
+[22.255505] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/kill.hpp\n'}
+[22.255987] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action\n'}
+[22.256051] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail\n'}
+[22.256083] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail/rotate_absolute__builder.hpp\n'}
+[22.256841] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail/rotate_absolute__type_support.hpp\n'}
+[22.256898] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail/rotate_absolute__traits.hpp\n'}
+[22.257980] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail/rotate_absolute__struct.hpp\n'}
+[22.261230] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/rotate_absolute.hpp\n'}
+[22.261304] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg\n'}
+[22.261339] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail\n'}
+[22.261368] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/color__struct.hpp\n'}
+[22.261479] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/color__builder.hpp\n'}
+[22.261544] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/color__type_support.hpp\n'}
+[22.261575] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/pose__struct.hpp\n'}
+[22.261602] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/color__traits.hpp\n'}
+[22.262048] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/pose__type_support.hpp\n'}
+[22.262126] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/pose__traits.hpp\n'}
+[22.262523] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/pose__builder.hpp\n'}
+[22.262584] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/pose.hpp\n'}
+[22.262727] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/color.hpp\n'}
+[22.262779] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[22.263154] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim\n'}
+[22.263221] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv\n'}
+[22.263253] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail\n'}
+[22.263283] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/kill__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[22.263613] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_relative__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[22.263678] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/dds_fastrtps\n'}
+[22.264101] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/spawn__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[22.264168] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/set_pen__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[22.264467] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_absolute__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[22.264524] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action\n'}
+[22.264557] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail\n'}
+[22.264797] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail/dds_fastrtps\n'}
+[22.265058] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail/rotate_absolute__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[22.265284] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg\n'}
+[22.265326] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[22.265573] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail\n'}
+[22.265629] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/color__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[22.265661] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/dds_fastrtps\n'}
+[22.265689] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/pose__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[22.266131] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/lib/libturtlesim__rosidl_typesupport_fastrtps_cpp.so\n'}
+[22.266608] (turtlesim) StdoutLine: {'line': b'-- Set runtime path of "/home/larox/ros2_ws/install/turtlesim/lib/libturtlesim__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[22.266663] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim\n'}
+[22.266695] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv\n'}
+[22.266722] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail\n'}
+[22.266748] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_relative__rosidl_typesupport_introspection_c.h\n'}
+[22.267091] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/kill__rosidl_typesupport_introspection_c.h\n'}
+[22.267156] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_relative__type_support.c\n'}
+[22.267716] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/kill__type_support.c\n'}
+[22.267773] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/spawn__type_support.c\n'}
+[22.268100] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/set_pen__rosidl_typesupport_introspection_c.h\n'}
+[22.268140] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/spawn__rosidl_typesupport_introspection_c.h\n'}
+[22.268168] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_absolute__rosidl_typesupport_introspection_c.h\n'}
+[22.268496] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/set_pen__type_support.c\n'}
+[22.268554] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_absolute__type_support.c\n'}
+[22.268900] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action\n'}
+[22.269113] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail\n'}
+[22.269147] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail/rotate_absolute__type_support.c\n'}
+[22.269400] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail/rotate_absolute__rosidl_typesupport_introspection_c.h\n'}
+[22.269455] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg\n'}
+[22.269487] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail\n'}
+[22.269515] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/pose__rosidl_typesupport_introspection_c.h\n'}
+[22.269738] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/pose__type_support.c\n'}
+[22.269793] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/color__type_support.c\n'}
+[22.269969] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/color__rosidl_typesupport_introspection_c.h\n'}
+[22.270174] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[22.270576] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/lib/libturtlesim__rosidl_typesupport_introspection_c.so\n'}
+[22.271128] (turtlesim) StdoutLine: {'line': b'-- Set runtime path of "/home/larox/ros2_ws/install/turtlesim/lib/libturtlesim__rosidl_typesupport_introspection_c.so" to ""\n'}
+[22.271189] (-) TimerEvent: {}
+[22.271263] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/lib/libturtlesim__rosidl_typesupport_c.so\n'}
+[22.271640] (turtlesim) StdoutLine: {'line': b'-- Set runtime path of "/home/larox/ros2_ws/install/turtlesim/lib/libturtlesim__rosidl_typesupport_c.so" to ""\n'}
+[22.271695] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim\n'}
+[22.271728] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv\n'}
+[22.271756] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail\n'}
+[22.271781] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/kill__rosidl_typesupport_introspection_cpp.hpp\n'}
+[22.272136] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_relative__type_support.cpp\n'}
+[22.272199] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_absolute__rosidl_typesupport_introspection_cpp.hpp\n'}
+[22.272541] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/set_pen__rosidl_typesupport_introspection_cpp.hpp\n'}
+[22.272611] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/set_pen__type_support.cpp\n'}
+[22.273092] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/spawn__type_support.cpp\n'}
+[22.273156] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_absolute__type_support.cpp\n'}
+[22.273435] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/teleport_relative__rosidl_typesupport_introspection_cpp.hpp\n'}
+[22.273489] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/spawn__rosidl_typesupport_introspection_cpp.hpp\n'}
+[22.273785] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/srv/detail/kill__type_support.cpp\n'}
+[22.273840] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action\n'}
+[22.273873] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail\n'}
+[22.274132] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail/rotate_absolute__type_support.cpp\n'}
+[22.274606] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/action/detail/rotate_absolute__rosidl_typesupport_introspection_cpp.hpp\n'}
+[22.274674] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg\n'}
+[22.274713] (turtlesim) StdoutLine: {'line': b'-- Up-to-date: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail\n'}
+[22.274746] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/color__type_support.cpp\n'}
+[22.275083] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/pose__rosidl_typesupport_introspection_cpp.hpp\n'}
+[22.275158] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/pose__type_support.cpp\n'}
+[22.275552] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/include/turtlesim/turtlesim/msg/detail/color__rosidl_typesupport_introspection_cpp.hpp\n'}
+[22.275607] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/lib/libturtlesim__rosidl_typesupport_introspection_cpp.so\n'}
+[22.276196] (turtlesim) StdoutLine: {'line': b'-- Set runtime path of "/home/larox/ros2_ws/install/turtlesim/lib/libturtlesim__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[22.276261] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/lib/libturtlesim__rosidl_typesupport_cpp.so\n'}
+[22.277036] (turtlesim) StdoutLine: {'line': b'-- Set runtime path of "/home/larox/ros2_ws/install/turtlesim/lib/libturtlesim__rosidl_typesupport_cpp.so" to ""\n'}
+[22.277099] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/environment/pythonpath.sh\n'}
+[22.277138] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/environment/pythonpath.dsv\n'}
+[22.277165] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim-1.4.3-py3.10.egg-info\n'}
+[22.277636] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim-1.4.3-py3.10.egg-info/SOURCES.txt\n'}
+[22.277741] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim-1.4.3-py3.10.egg-info/PKG-INFO\n'}
+[22.278216] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim-1.4.3-py3.10.egg-info/top_level.txt\n'}
+[22.278595] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim-1.4.3-py3.10.egg-info/dependency_links.txt\n'}
+[22.279193] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim\n'}
+[22.279255] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv\n'}
+[22.279288] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/_set_pen_s.c\n'}
+[22.279618] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/_kill_s.c\n'}
+[22.279676] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/_set_pen.py\n'}
+[22.279957] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/_kill.py\n'}
+[22.280014] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/_teleport_relative.py\n'}
+[22.280153] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/_teleport_absolute_s.c\n'}
+[22.280208] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/_teleport_absolute.py\n'}
+[22.280496] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/_teleport_relative_s.c\n'}
+[22.280554] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/_spawn.py\n'}
+[22.280588] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/__init__.py\n'}
+[22.281041] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/_spawn_s.c\n'}
+[22.281103] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/_turtlesim_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[22.281380] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/turtlesim_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[22.281436] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/_turtlesim_s.ep.rosidl_typesupport_c.c\n'}
+[22.282010] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/action\n'}
+[22.282074] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/action/_rotate_absolute.py\n'}
+[22.282515] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/action/_rotate_absolute_s.c\n'}
+[22.282570] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/action/__init__.py\n'}
+[22.283079] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/_turtlesim_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[22.283344] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/libturtlesim__rosidl_generator_py.so\n'}
+[22.283598] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/msg\n'}
+[22.283762] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/msg/_color.py\n'}
+[22.283796] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/msg/_color_s.c\n'}
+[22.284020] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/msg/_pose.py\n'}
+[22.284265] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/msg/__init__.py\n'}
+[22.284332] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/msg/_pose_s.c\n'}
+[22.284543] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/turtlesim_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[22.284755] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/turtlesim_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[22.285275] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/__init__.py\n'}
+[22.334206] (turtlesim) StdoutLine: {'line': b"Listing '/home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim'...\n"}
+[22.334367] (turtlesim) StdoutLine: {'line': b"Compiling '/home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/__init__.py'...\n"}
+[22.334418] (turtlesim) StdoutLine: {'line': b"Listing '/home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/action'...\n"}
+[22.334457] (turtlesim) StdoutLine: {'line': b"Compiling '/home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/action/__init__.py'...\n"}
+[22.334486] (turtlesim) StdoutLine: {'line': b"Compiling '/home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/action/_rotate_absolute.py'...\n"}
+[22.334512] (turtlesim) StdoutLine: {'line': b"Listing '/home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/msg'...\n"}
+[22.334537] (turtlesim) StdoutLine: {'line': b"Compiling '/home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/msg/__init__.py'...\n"}
+[22.334563] (turtlesim) StdoutLine: {'line': b"Compiling '/home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/msg/_color.py'...\n"}
+[22.334588] (turtlesim) StdoutLine: {'line': b"Compiling '/home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/msg/_pose.py'...\n"}
+[22.334612] (turtlesim) StdoutLine: {'line': b"Listing '/home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv'...\n"}
+[22.334636] (turtlesim) StdoutLine: {'line': b"Compiling '/home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/__init__.py'...\n"}
+[22.334664] (turtlesim) StdoutLine: {'line': b"Compiling '/home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/_kill.py'...\n"}
+[22.334688] (turtlesim) StdoutLine: {'line': b"Compiling '/home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/_set_pen.py'...\n"}
+[22.334713] (turtlesim) StdoutLine: {'line': b"Compiling '/home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/_spawn.py'...\n"}
+[22.334737] (turtlesim) StdoutLine: {'line': b"Compiling '/home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/_teleport_absolute.py'...\n"}
+[22.334761] (turtlesim) StdoutLine: {'line': b"Compiling '/home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/srv/_teleport_relative.py'...\n"}
+[22.339235] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/turtlesim_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[22.339824] (turtlesim) StdoutLine: {'line': b'-- Set runtime path of "/home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/turtlesim_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[22.340347] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/turtlesim_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[22.340651] (turtlesim) StdoutLine: {'line': b'-- Set runtime path of "/home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/turtlesim_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[22.340930] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/turtlesim_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[22.341525] (turtlesim) StdoutLine: {'line': b'-- Set runtime path of "/home/larox/ros2_ws/install/turtlesim/local/lib/python3.10/dist-packages/turtlesim/turtlesim_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[22.341584] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/lib/libturtlesim__rosidl_generator_py.so\n'}
+[22.342223] (turtlesim) StdoutLine: {'line': b'-- Set runtime path of "/home/larox/ros2_ws/install/turtlesim/lib/libturtlesim__rosidl_generator_py.so" to ""\n'}
+[22.342285] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/action/RotateAbsolute.idl\n'}
+[22.342632] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/msg/Color.idl\n'}
+[22.343011] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/msg/Pose.idl\n'}
+[22.343289] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/srv/Kill.idl\n'}
+[22.343346] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/srv/SetPen.idl\n'}
+[22.343590] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/srv/Spawn.idl\n'}
+[22.343644] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/srv/TeleportAbsolute.idl\n'}
+[22.344004] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/srv/TeleportRelative.idl\n'}
+[22.344278] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/action/RotateAbsolute.action\n'}
+[22.344477] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/msg/Color.msg\n'}
+[22.344674] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/msg/Pose.msg\n'}
+[22.344948] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/srv/Kill.srv\n'}
+[22.345162] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/srv/Kill_Request.msg\n'}
+[22.345545] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/srv/Kill_Response.msg\n'}
+[22.345610] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/srv/SetPen.srv\n'}
+[22.345648] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/srv/SetPen_Request.msg\n'}
+[22.346035] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/srv/SetPen_Response.msg\n'}
+[22.346275] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/srv/Spawn.srv\n'}
+[22.346330] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/srv/Spawn_Request.msg\n'}
+[22.346575] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/srv/Spawn_Response.msg\n'}
+[22.346847] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/srv/TeleportAbsolute.srv\n'}
+[22.347020] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/srv/TeleportAbsolute_Request.msg\n'}
+[22.347354] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/srv/TeleportAbsolute_Response.msg\n'}
+[22.347504] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/srv/TeleportRelative.srv\n'}
+[22.347846] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/srv/TeleportRelative_Request.msg\n'}
+[22.347911] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/srv/TeleportRelative_Response.msg\n'}
+[22.348304] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/lib/turtlesim/turtlesim_node\n'}
+[22.358245] (turtlesim) StdoutLine: {'line': b'-- Set runtime path of "/home/larox/ros2_ws/install/turtlesim/lib/turtlesim/turtlesim_node" to ""\n'}
+[22.358418] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/lib/turtlesim/turtle_teleop_key\n'}
+[22.360326] (turtlesim) StdoutLine: {'line': b'-- Set runtime path of "/home/larox/ros2_ws/install/turtlesim/lib/turtlesim/turtle_teleop_key" to ""\n'}
+[22.360407] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/lib/turtlesim/draw_square\n'}
+[22.364721] (turtlesim) StdoutLine: {'line': b'-- Set runtime path of "/home/larox/ros2_ws/install/turtlesim/lib/turtlesim/draw_square" to ""\n'}
+[22.364870] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/lib/turtlesim/mimic\n'}
+[22.369735] (turtlesim) StdoutLine: {'line': b'-- Set runtime path of "/home/larox/ros2_ws/install/turtlesim/lib/turtlesim/mimic" to ""\n'}
+[22.371496] (-) TimerEvent: {}
+[22.371621] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/images\n'}
+[22.371661] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/images/bouncy.png\n'}
+[22.371690] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/images/eloquent.png\n'}
+[22.371717] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/images/rolling.png\n'}
+[22.371741] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/images/galactic.png\n'}
+[22.371766] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/images/crystal.png\n'}
+[22.371795] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/images/ardent.png\n'}
+[22.373226] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/images/dashing.png\n'}
+[22.373296] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/images/humble.png\n'}
+[22.373338] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/images/foxy.png\n'}
+[22.373556] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/launch\n'}
+[22.373615] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/launch/multisim.launch.py\n'}
+[22.374185] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/ament_index/resource_index/package_run_dependencies/turtlesim\n'}
+[22.374529] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/ament_index/resource_index/parent_prefix_path/turtlesim\n'}
+[22.376232] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/environment/ament_prefix_path.sh\n'}
+[22.376512] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/environment/ament_prefix_path.dsv\n'}
+[22.376557] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/environment/path.sh\n'}
+[22.376603] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/environment/path.dsv\n'}
+[22.376640] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/local_setup.bash\n'}
+[22.376670] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/local_setup.sh\n'}
+[22.376696] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/local_setup.zsh\n'}
+[22.377168] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/local_setup.dsv\n'}
+[22.377261] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/package.dsv\n'}
+[22.377296] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/ament_index/resource_index/packages/turtlesim\n'}
+[22.377761] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/cmake/export_turtlesim__rosidl_generator_cExport.cmake\n'}
+[22.377839] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/cmake/export_turtlesim__rosidl_generator_cExport-noconfig.cmake\n'}
+[22.377878] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/cmake/export_turtlesim__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[22.378283] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/cmake/export_turtlesim__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[22.378536] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/cmake/export_turtlesim__rosidl_generator_cppExport.cmake\n'}
+[22.378599] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/cmake/export_turtlesim__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[22.379363] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/cmake/export_turtlesim__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[22.379430] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/cmake/turtlesim__rosidl_typesupport_introspection_cExport.cmake\n'}
+[22.379475] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/cmake/turtlesim__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[22.379568] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/cmake/turtlesim__rosidl_typesupport_cExport.cmake\n'}
+[22.379787] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/cmake/turtlesim__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[22.380012] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/cmake/turtlesim__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[22.380356] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/cmake/turtlesim__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[22.380411] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/cmake/turtlesim__rosidl_typesupport_cppExport.cmake\n'}
+[22.380729] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/cmake/turtlesim__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[22.380784] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/cmake/export_turtlesim__rosidl_generator_pyExport.cmake\n'}
+[22.381206] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/cmake/export_turtlesim__rosidl_generator_pyExport-noconfig.cmake\n'}
+[22.381504] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/cmake/rosidl_cmake-extras.cmake\n'}
+[22.381967] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[22.382028] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[22.382250] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[22.382411] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[22.382771] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[22.382826] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[22.383216] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/cmake/turtlesimConfig.cmake\n'}
+[22.383429] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/cmake/turtlesimConfig-version.cmake\n'}
+[22.383563] (turtlesim) StdoutLine: {'line': b'-- Installing: /home/larox/ros2_ws/install/turtlesim/share/turtlesim/package.xml\n'}
+[22.386728] (turtlesim) CommandEnded: {'returncode': 0}
+[22.418266] (turtlesim) JobEnded: {'identifier': 'turtlesim', 'rc': 0}
+[22.418961] (-) EventReactorShutdown: {}
